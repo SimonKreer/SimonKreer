@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi, I'm Simon 👋
 
-<!--
-**SimonKreer/SimonKreer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+16 years old, pursuing a dual study program in electrical engineering.
 
-Here are some ideas to get you started:
+🔧 What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Embedded Systems – ESP32/8266, Arduino projects
+CAD – designing in Fusion 360
+PCB Design – developing in EasyEDA
+Mathematics – advanced mathematics in my free time
+AI – local hosting, workflows, agentic tasks, vibe coding (certificates issued by Anthropic on LinkedIn)
+Electrical – domestic installations
+Automotive – occasionally wrenching on cars and built a go-kart
+Python – currently learning
