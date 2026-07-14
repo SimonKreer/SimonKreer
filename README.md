@@ -10,5 +10,5 @@ Hi, I'm Simon 👋
 - Mathematics – advanced mathematics in my free time
 - AI – local hosting, workflows, agentic tasks, vibe coding (certificates issued by Anthropic on LinkedIn)
 - Electrical – domestic installations
-- Automotive – occasionally wrenching on cars and built a go-kart
+- Automotive – occasionally working on cars and built a go-kart
 - Python – currently learning
