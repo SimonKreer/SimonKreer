@@ -11,4 +11,4 @@ Hi, I'm Simon 👋
 - AI – local hosting, workflows, agentic tasks, vibe coding (certificates issued by Anthropic on LinkedIn)
 - Electrical – domestic installations
 - Automotive – occasionally working on cars and built a go-kart
-- Python – currently learning
+- Python – currently improving
