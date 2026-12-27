@@ -1,6 +1,6 @@
 Hi, I'm Simon 👋
 
-16 years old, pursuing a dual study program in electrical engineering.
+Upper secondary student (year 11) in Germany, aiming for a dual study program in electrical engineering. Looking for an internship in summer 2027.
 
 🔧 What I do
 
